@@ -1,0 +1,25 @@
+{
+  "name": "women-safety-emergency-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Women Safety & Emergency Assistance Platform — Full-stack web application, real-time SOS coordination, volunteer dispatch, and admin analytics dashboard.",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix client",
+    "vercel-build": "npm install --prefix client && npm run build --prefix client",
+    "start": "NODE_ENV=production npm start --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
